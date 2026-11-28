@@ -20,6 +20,12 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Sacrament Meeting Planner",
   description: "Plan and view sacrament meetings.",
+  openGraph: {
+    title: "Sacrament Meeting Planner",
+    description: "Plan and view sacrament meetings.",
+    siteName: "Sacrament Meeting Planner",
+    type: "website",
+  },
 };
 
 export default function RootLayout({

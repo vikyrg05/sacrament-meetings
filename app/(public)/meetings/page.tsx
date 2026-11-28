@@ -1,4 +1,5 @@
 
+import type { Metadata } from "next";
 import MeetingCard from "@/components/MeetingCard";
 import MeetingSearch from "@/components/MeetingSearch";
 import Pagination from "@/components/Pagination";
@@ -6,6 +7,11 @@ import { getMeetings } from "@/lib/meetings-db";
 import type { SacramentMeeting } from "@/lib/types";
 import { connection } from "next/server";
 import { Suspense } from "react";
+
+export const metadata: Metadata = {
+    title: "Sacrament Meetings | Sacrament Meeting Planner",
+    description: "View upcoming sacrament meeting schedules, programs, speakers, and details.",
+};
 
 interface MeetingsPageProps {
     searchParams: Promise<{
